@@ -9,6 +9,10 @@ app.use(express.json());
 
 const api = express.Router();
 
+api.get('/health', (req, res) => {
+  res.json({ status: 'ok' });
+});
+
 api.use(async (req, res, next) => {
   const session = driver.session();
   try {

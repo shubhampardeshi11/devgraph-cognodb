@@ -131,19 +131,20 @@ git push -u origin main
 
 ## Deploy to Render (free tier)
 
-1. Push the repo to GitHub (steps above).
-2. Go to [render.com](https://render.com) and sign up / log in.
-3. Click **New → Blueprint** and connect your GitHub repo (Render reads `render.yaml`).
-4. Set environment variables when prompted:
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shubhampardeshi11/devgraph-cognodb)
+
+1. Click **Deploy to Render** above (or go to [render.com](https://render.com) → **New → Blueprint** and select this repo).
+2. Set environment variables when prompted:
    - `COGNODB_URI` — your `bolt+s://...` URI
    - `COGNODB_PASSWORD` — your CognoDB password
-5. After deploy, open the Render shell (or run locally) and seed the database:
+3. Wait for the build to finish (~3–5 min on first deploy).
+4. Database is already seeded if you ran `npm run seed` locally against the same CognoDB instance. Otherwise open the Render **Shell** and run:
 
 ```bash
 npm run seed
 ```
 
-6. Copy your Render URL (e.g. `https://devgraph-cognodb.onrender.com`) into the README demo section.
+5. Copy your Render URL (e.g. `https://devgraph-cognodb.onrender.com`) into the README demo section below.
 
 > **Note:** Free Render services spin down after inactivity. The first request may take ~30 seconds to wake up.
 
