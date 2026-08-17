@@ -1,0 +1,49 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+  <rect x="32" y="24" width="1216" height="670" rx="8" fill="#f8fafc" stroke="#dfe7ee"/>
+  <text x="118" y="110" font-size="48" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">DevGraph: CognoDB Knowledge Engine</text>
+  <text x="118" y="152" font-size="25" font-family="Segoe UI, Arial, sans-serif" fill="#4b5563">Interactive skill dependency analysis &amp; team recommendation powered by graph traversals.</text>
+  <line x1="118" y1="182" x2="1162" y2="182" stroke="#dbe2ea"/>
+
+  <rect x="118" y="206" width="250" height="52" rx="8" fill="#e2e8f0"/>
+  <text x="160" y="239" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#334155">Multi-Hop Skill Pathways</text>
+
+  <rect x="382" y="206" width="260" height="52" rx="8" fill="#e2e8f0"/>
+  <text x="438" y="239" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#334155">Project Team Matcher</text>
+
+  <rect x="656" y="206" width="200" height="52" rx="8" fill="#0f6ad5"/>
+  <text x="704" y="239" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#ffffff">Full Graph View</text>
+
+  <rect x="118" y="286" width="1044" height="330" rx="12" fill="#ffffff" stroke="#dbe2ea"/>
+  <rect x="118" y="286" width="1044" height="46" fill="#e2e8f0"/>
+  <text x="150" y="316" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">Developer</text>
+  <text x="420" y="316" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">Role Title</text>
+  <text x="720" y="316" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">Skill Node</text>
+  <text x="990" y="316" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">Proficiency</text>
+
+  <line x1="118" y1="332" x2="1162" y2="332" stroke="#dfe7ee"/>
+  <text x="150" y="378" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Aarav Sharma</text>
+  <text x="420" y="378" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Full-Stack Developer</text>
+  <text x="720" y="378" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">JavaScript</text>
+  <text x="990" y="378" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Expert</text>
+
+  <text x="150" y="422" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Aarav Sharma</text>
+  <text x="420" y="422" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Full-Stack Developer</text>
+  <text x="720" y="422" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">React</text>
+  <text x="990" y="422" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Advanced</text>
+
+  <text x="150" y="466" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Aarav Sharma</text>
+  <text x="420" y="466" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Full-Stack Developer</text>
+  <text x="720" y="466" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Node.js</text>
+  <text x="990" y="466" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Intermediate</text>
+
+  <text x="150" y="510" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Neha Gupta</text>
+  <text x="420" y="510" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Backend Engineer</text>
+  <text x="720" y="510" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Node.js</text>
+  <text x="990" y="510" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Expert</text>
+
+  <text x="150" y="554" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Priya Nair</text>
+  <text x="420" y="554" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Data Engineer</text>
+  <text x="720" y="554" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Graph Databases</text>
+  <text x="990" y="554" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Expert</text>
+</svg>

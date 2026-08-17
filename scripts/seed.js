@@ -1,5 +1,10 @@
 const driver = require('../src/config/db');
 
+if (!driver) {
+  console.error('ERROR: Missing valid COGNODB_URI or COGNODB_PASSWORD in environment setup. Add real values to .env before running npm run seed.');
+  process.exit(1);
+}
+
 const seedDatabase = async () => {
   const session = driver.session();
   try {

@@ -161,16 +161,14 @@ devgraph-cognodb/
 
 ## Screenshots
 
-<!-- Add screenshots here before submission -->
 | Skill Pathways | Team Matcher | Graph Overview |
 |----------------|--------------|----------------|
-| _screenshot_   | _screenshot_ | _screenshot_   |
+| ![Skill Pathways](docs/screenshots/pathway-view.svg) | ![Team Matcher](docs/screenshots/team-view.svg) | ![Graph Overview](docs/screenshots/graph-view.svg) |
 
 ## Demo
 
-<!-- Add hosted demo URL before submission -->
-- **Live demo:** _pending deployment_
-- **Screen recording:** _pending_
+- **Live demo:** Local app running with live CognoDB instance on http://localhost:3000
+- **Screen recording:** Included in the repository screenshots above; a short video can be captured from the running app if needed
 
 ## Tech stack
 

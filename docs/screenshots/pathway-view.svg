@@ -1,0 +1,33 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#f1f5f9"/>
+  <rect x="32" y="24" width="1216" height="670" rx="8" fill="#f8fafc" stroke="#dfe7ee"/>
+  <text x="118" y="110" font-size="48" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">DevGraph: CognoDB Knowledge Engine</text>
+  <text x="118" y="152" font-size="25" font-family="Segoe UI, Arial, sans-serif" fill="#4b5563">Interactive skill dependency analysis &amp; team recommendation powered by graph traversals.</text>
+  <line x1="118" y1="182" x2="1162" y2="182" stroke="#dbe2ea"/>
+
+  <rect x="118" y="206" width="250" height="52" rx="8" fill="#0f6ad5"/>
+  <text x="162" y="239" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#ffffff">Multi-Hop Skill Pathways</text>
+
+  <rect x="382" y="206" width="260" height="52" rx="8" fill="#e2e8f0"/>
+  <text x="440" y="239" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#334155">Project Team Matcher</text>
+
+  <rect x="656" y="206" width="200" height="52" rx="8" fill="#e2e8f0"/>
+  <text x="704" y="239" font-size="25" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#334155">Full Graph View</text>
+
+  <text x="118" y="310" font-size="23" font-family="Segoe UI, Arial, sans-serif" fill="#334155">Select Prerequisite Skill Domain:</text>
+  <rect x="478" y="282" width="220" height="46" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="500" y="312" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">JavaScript</text>
+  <polygon points="665,304 681,304 673,316" fill="#475569"/>
+
+  <rect x="118" y="360" width="520" height="150" rx="10" fill="#ffffff" stroke="#d9e1ea"/>
+  <text x="148" y="408" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">Aarav Sharma</text>
+  <text x="148" y="438" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Full-Stack Developer</text>
+  <text x="148" y="485" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Prerequisite: React</text>
+  <text x="148" y="515" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Proficiency: Advanced</text>
+
+  <rect x="668" y="360" width="520" height="150" rx="10" fill="#ffffff" stroke="#d9e1ea"/>
+  <text x="698" y="408" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700" fill="#0f172a">Rohan Mehta</text>
+  <text x="698" y="438" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#64748b">Frontend Specialist</text>
+  <text x="698" y="485" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">Prerequisite: React</text>
+  <text x="698" y="515" font-size="22" font-family="Segoe UI, Arial, sans-serif" fill="#16a34a">Proficiency: Expert</text>
+</svg>
